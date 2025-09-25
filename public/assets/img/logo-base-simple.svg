@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo com gradiente -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Retângulo de fundo -->
+  <rect width="200" height="60" rx="8" fill="url(#bgGradient)" />
+  
+  <!-- Ícone de cubo à esquerda -->
+  <g transform="translate(15, 15)">
+    <!-- Cubo 3D simples -->
+    <polygon points="0,15 15,0 30,15 15,30" fill="#ffffff" opacity="0.3"/>
+    <polygon points="15,0 30,15 30,30 15,15" fill="#ffffff" opacity="0.6"/>
+    <polygon points="0,15 15,30 30,30 15,15" fill="#ffffff" opacity="0.9"/>
+  </g>
+  
+  <!-- Texto B.A.S.E -->
+  <text x="60" y="20" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="url(#textGradient)">B.A.S.E</text>
+  <text x="60" y="38" font-family="Arial, sans-serif" font-size="10" fill="#ffffff" opacity="0.8">Sistema de Gestão</text>
+  <text x="60" y="50" font-family="Arial, sans-serif" font-size="8" fill="#ffffff" opacity="0.6">Business Administration System Enterprise</text>
+</svg>
