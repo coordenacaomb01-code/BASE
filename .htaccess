@@ -1,0 +1,11 @@
+# Configuração simples para evitar loops
+RewriteEngine On
+
+# Bloquear acesso a pastas sensíveis
+RewriteRule ^(config|app|database)/ - [F,L]
+
+# Redirecionar apenas se não estiver já em public/
+RewriteCond %{REQUEST_URI} !^/Sistema/public/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ public/$1 [L]

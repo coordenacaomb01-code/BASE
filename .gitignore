@@ -1,0 +1,82 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment & Config
+.env
+.env.local
+.env.production
+config/database.php
+
+# Logs
+/logs/
+*.log
+error_log
+
+# Cache
+/cache/
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PHP
+*.php~
+*.phps
+
+# Backup files
+*.bak
+*.backup
+*.sql~
+
+# Upload directories (if you have file uploads)
+/public/uploads/
+/storage/uploads/
+
+# Session files
+/sessions/
+
+# Composer
+composer.phar
+/vendor/
+
+# PHPUnit
+/phpunit.xml
+.phpunit.result.cache
+
+# Coverage reports
+/coverage/
+
+# Local development
+/public/storage
+/storage/*.key
+
+# Package files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+*.tgz
+
+# Ignore specific config files with sensitive data
+config/config.php
+
+# But keep the example/template config
+!config/config.example.php
